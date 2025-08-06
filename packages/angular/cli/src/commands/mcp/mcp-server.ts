@@ -11,12 +11,12 @@ import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import type { AngularWorkspace } from '../../utilities/config';
 import { VERSION } from '../../utilities/version';
+import { registerInstructionsResource } from './resources/instructions';
 import { registerBestPracticesTool } from './tools/best-practices';
 import { registerDocSearchTool } from './tools/doc-search';
 import { registerFindExampleTool } from './tools/examples';
-import { registerListProjectsTool } from './tools/projects';
-import { registerInstructionsResource } from './resources/instructions';
 import { registerModernizeTool } from './tools/modernize';
+import { registerListProjectsTool } from './tools/projects';
 
 export async function createMcpServer(
   context: {
