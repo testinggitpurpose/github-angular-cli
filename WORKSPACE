@@ -230,7 +230,7 @@ load("@bazel_tools//tools/build_defs/repo:git.bzl", "git_repository")
 
 git_repository(
     name = "devinfra",
-    commit = "361ceb676a715e1aedf3d6cd64ecae5dee6a3e5f",
+    commit = "51b5bd17ad406b2928cc98ec6aa9a7562e96a1ff",
     remote = "https://github.com/angular/dev-infra.git",
 )
 
